@@ -1,16 +1,33 @@
-## Hi there 👋
+### 👋 哈喽，我是专注编程教育与AI实战教学的songzeyi
 
-<!--
-**songzeyi/songzeyi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+自主创办编程培训学堂，用通俗易懂的方式，带不同阶段的学员玩转编程与AI工具，从入门到实战落地。
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎯 我的教学方向
+
+### 🧒 青少年编程 & 竞赛培优
+- Scratch 趣味图形化编程启蒙
+- Python 零基础系统入门
+- C++ 编程精讲 + 信息学奥赛NOIP/NOI培优集训
+
+### 👨‍💻 成人/大学生进阶实战
+- Vibe Coding 智能编程新玩法教学
+- 主流AI智能体实战部署：OpenClaw龙虾、Hermes等
+- 热门AI编程工具全流程落地教学
+- 从零入门 → 项目实战 → 技术接单 全链路指导
+
+---
+
+## 🛠 我的技术栈
+C++ | Python | Scratch | Vue | Node.js | AI智能体部署 | 全栈项目开发
+
+---
+
+## 💡 我的教学理念
+拒绝空洞理论，只讲能落地的实战内容。
+既要帮孩子打牢编程基础、冲刺竞赛升学，也能带成人用AI高效编程、实现副业接单。
+
+---
+
+📩 欢迎同行交流技术，学员咨询课程，一起玩转AI高效编程！
